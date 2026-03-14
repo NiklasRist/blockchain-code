@@ -15,7 +15,7 @@
     "chai": "^4.5.0",
     "ethereum-waffle": "^4.0.10",
     "ethers": "^5.8.0",
-    "hardhat": "^2.27.1"
+    "hardhat": "^3.1.12"
   },
   "dependencies": {
     "dotenv": "^17.2.3"
